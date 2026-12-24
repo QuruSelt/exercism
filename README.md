@@ -3,5 +3,5 @@
 Exercism auto-save repo
 
 ### Tracks:
-* [] C#
-* [] Wren
+* [ ] C#
+* [ ] Wren
